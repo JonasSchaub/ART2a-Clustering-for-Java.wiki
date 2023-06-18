@@ -1,0 +1,4 @@
+Welcome to the ART2a-Clustering-for-Java wiki! See list of contents below:
+* [1. Example Usage of ART 2-A clustering in single machine precision](https://github.com/JonasSchaub/FragmentFingerprints/wiki/1.-General-Example-Usage)
+* [2. Example Usage of ART 2-A clustering in double machine precision](https://github.com/JonasSchaub/FragmentFingerprints/wiki/2.-Chemical-Example-Usage)
+* [3. Example Usage of parallised ART 2-A clustering in single machine precision.](https://github.com/JonasSchaub/FragmentFingerprints/wiki/3.-Example-Usage-with-predefined-Fragments)

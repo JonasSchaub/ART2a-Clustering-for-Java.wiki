@@ -23,47 +23,83 @@ for (Future<IArt2aClusteringResult> tmpFuture : tmpFuturesList) {
 
 <br></br>
 Output:
+<br></br>
 Vigilance parameter: 0.1
+<br></br>
 Number of detected clusters: 6
+<br></br>
 Get cluster indices in cluster 0: {4, 6, 7, 9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.2
+<br></br>
 Number of detected clusters: 6
+<br></br>
 Get cluster indices in cluster 0: {4, 6, 7, 9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.3
+<br></br>
 Number of detected clusters: 6
+<br></br>
 Get cluster indices in cluster 0: {4, 6, 7, 9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.4
+<br></br>
 Number of detected clusters: 8
+<br></br>
 Get cluster indices in cluster 0: {6, 9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.5
-Number of detected clusters: 
+<br></br>
+Number of detected clusters: 9
+<br></br>
 Get cluster indices in cluster 0: {9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.6
+<br></br>
 Number of detected clusters: 10
+<br></br>
 Get cluster indices in cluster 0: {9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.7
+<br></br>
 Number of detected clusters: 10
+<br></br>
 Get cluster indices in cluster 0: {9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
+<br></br>
 <br></br>
 Vigilance parameter: 0.8
+<br></br>
 Number of detected clusters: 10
+<br></br>
 Get cluster indices in cluster 0: {9}
+<br></br>
 Get cluster representatives for cluster 0: 9 
 <br></br>
+<br></br>
 Vigilance parameter: 0.9
+<br></br>
 Number of detected clusters: 10
+<br></br>
 Get cluster indices in cluster 0: {9}
+<br></br>
 Get cluster representatives for cluster 0: 9 

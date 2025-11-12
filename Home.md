@@ -1,3 +1,3 @@
 Welcome to the ART2a-Clustering-for-Java wiki! See list of contents below:
-* [1. Example Usage of ART 2-A clustering in single machine precision](https://github.com/JonasSchaub/ART2a-Clustering-for-Java/wiki/1.-Example-Usage-of-ART-2-A-clustering-in-single-machine-precision)
-* [2. Example Usage of parallised ART 2-A clustering in single machine precision.](https://github.com/JonasSchaub/ART2a-Clustering-for-Java/wiki/Example-Usage-of-parallised-ART-2-A-clustering-in-single-machine-precision.)
+* [1. Basic example with default values](https://github.com/JonasSchaub/ART2a-Clustering-for-Java/wiki/1.-Basic-example-with-default-values)
+* [2. Basic example with pre‐processing](https://github.com/JonasSchaub/ART2a-Clustering-for-Java/wiki/2.-Basic-example-with-pre‐processing)
